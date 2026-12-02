@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eef1f7;
+}
+
+.container {
+    width: 900px;
+    min-height: 520px;
+    display: flex;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.welcome-section {
+    width: 45%;
+    background: linear-gradient(135deg, #101b3d, #263d75);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+}
+
+.welcome-section h1 {
+    font-size: 34px;
+    margin-bottom: 18px;
+}
+
+.welcome-section p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+    color: #d8e0f5;
+}
+
+.login-section {
+    width: 55%;
+    padding: 65px 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-section h2 {
+    font-size: 30px;
+    color: #17264b;
+    margin-bottom: 10px;
+}
+
+.login-section > p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #26334f;
+    font-weight: 600;
+}
+
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d6dbe5;
+    border-radius: 8px;
+    margin-bottom: 22px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #3859a5;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+
+a {
+    color: #3859a5;
+    text-decoration: none;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #263d75;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #17264b;
+}
+
+.signup {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: 92%;
+        flex-direction: column;
+    }
+
+    .welcome-section,
+    .login-section {
+        width: 100%;
+        padding: 35px;
+    }
+}
