@@ -1,12 +1,14 @@
 
 from flask import Flask, render_template, request, redirect, url_for, session
 import sqlite3
+import os
 from werkzeug.security import generate_password_hash, check_password_hash
+from database import create_database
 
 app = Flask(__name__)
-import os
 
 app.secret_key = os.environ.get("SECRET_KEY", "local-development-key")
+create_database()
 
 def get_db_connection():
     connection = sqlite3.connect("users.db")
